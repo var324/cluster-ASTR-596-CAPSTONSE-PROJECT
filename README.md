@@ -9,5 +9,5 @@
 # Datasets 
 
 1. Dataset from Gaia - ASTR596-result.csv
-2. Reduced dataset withing 3 sigma error -
+2. Reduced dataset withing 3 sigma error - filtered_stars_3sigma.csv
 3. Dataset with g-r compared sources compared with gaia data within 3 sigma used for isochrone fitting - 
