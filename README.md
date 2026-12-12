@@ -12,4 +12,4 @@
 2. Reduced dataset withing 3 sigma error - filtered_stars_3sigma.csv
 3. Dataset with g-r compared sources compared with gaia data within 3 sigma used for isochrone fitting - M67_matched_stars.csv
 
-# Isochrone.txt - obtained from PARSEC CMD 3.7
+# Isochrone.txt - obtained from PARSEC CMD 3.7 with isochrone data
